@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "id": "plimsoll-line",
+    "title": "The Plimsoll line was not invented by Plimsoll",
+    "family": "diorama",
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "durationSec": 76,
+    "plaque": "",
+    "tailSec": 0.4
+  },
+  "accents": [],
+  "scenes": [
+    { "id": "hook",  "component": "PlimsollHook",  "from": 0, "to": 0, "sentences": [0, 1] },
+    { "id": "old",   "component": "PlimsollOld",   "from": 0, "to": 0, "sentences": [2, 3],   "xf": 0.35 },
+    { "id": "scale", "component": "PlimsollScale", "from": 0, "to": 0, "sentences": [4, 7],   "xf": 0.35 },
+    { "id": "law",   "component": "PlimsollLaw",   "from": 0, "to": 0, "sentences": [8, 11],  "xf": 0.35 },
+    { "id": "marks", "component": "PlimsollMarks", "from": 0, "to": 0, "sentences": [12, 16], "xf": 0.35 },
+    { "id": "today", "component": "PlimsollToday", "from": 0, "to": 0, "sentences": [17, 17], "xf": 0.35 }
+  ],
+  "overlays": [
+    { "type": "pill", "from": 0, "to": 0, "sentence": 4,  "offset": 0.6, "x": 0.5, "y": 0.2,  "text": "Freeboard", "tone": "neutral" },
+    { "type": "pill", "from": 0, "to": 0, "sentence": 6,  "offset": 0.9, "x": 0.5, "y": 0.2,  "text": "Draught scale", "tone": "neutral" },
+    { "type": "pill", "from": 0, "to": 0, "sentence": 9,  "offset": 0.2, "x": 0.5, "y": 0.2,  "text": "1876", "tone": "gold" },
+    { "type": "pill", "from": 0, "to": 0, "sentence": 12, "offset": 0.3, "x": 0.5, "y": 0.2,  "text": "1894", "tone": "gold" },
+    { "type": "pill", "from": 0, "to": 0, "sentence": 14, "offset": 0.4, "x": 0.5, "y": 0.2,  "text": "1,000 vs 1,025 kg/m³", "tone": "blue" },
+    { "type": "pill", "from": 0, "to": 0, "sentence": 14, "offset": 0.4, "x": 0.5, "y": 0.27, "text": "Effect exaggerated", "tone": "coral" }
+  ]
+}
